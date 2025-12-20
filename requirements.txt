@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+langchain
+langchain-ollama
+langchain-chroma
+langgraph
+openai
+sqlalchemy
+pymysql
+celery
+redis
+slowapi

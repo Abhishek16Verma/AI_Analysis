@@ -1,0 +1,45 @@
+High-Level Architecture:
+
+Frontend (React / Streamlit)
+        |
+        |  REST / WebSocket
+        ↓
+FastAPI Backend
+        |
+        |  Request → Job ID
+        ↓
+LangGraph Orchestrator
+        |
+        |  State + Workflow
+        ↓
+LLM (via LangChain)
+        |
+        |  Tool calls (MCP)
+        ↓
+MCP Servers
+ ├── Database MCP
+ ├── File MCP
+ ├── External API MCP
+ └── Analytics MCP
+        |
+        ↓
+MySQL / S3 / APIs
+
+
+LangGraph (Brain / Orchestrator) Workflow:
+
+[Input]
+   ↓
+[Planner Agent]
+   ↓
+[Data Fetch Agent] ──► MCP(DB)
+   ↓
+[Analysis Agent]
+   ↓
+[Validator Agent]
+   ↓ (fail)
+[Retry / Fix]
+   ↓
+[Report Generator] ──► MCP(File)
+   ↓
+[Finish]
