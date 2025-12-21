@@ -1,7 +1,14 @@
 
 from langgraph.graph import StateGraph, END
-from graph.state import GraphState
-from graph.nodes import planner, fetcher, analyzer, validator, reporter
+from app.graph.state import GraphState
+from app.graph.nodes import planner, fetcher, analyzer, validator, reporter
+
+
+# def build_graph(state):
+#     # Dummy implementation for demonstration
+#     state["valid"] = True
+#     state["analysis"] = {"result": "Graph executed successfully"}
+#     return state
 
 graph = StateGraph(GraphState)
 

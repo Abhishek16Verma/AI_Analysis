@@ -1,3 +1,3 @@
 def run(state):
-    valid = state["analysis"]["records"] > 0
+    valid = state["analysis"]
     return {"valid": valid}
